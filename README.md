@@ -26,46 +26,40 @@ It features a modern dark-zinc theme, live telemetry cards, dynamic invoices con
 
 ---
 
-## 🏗 Project Folder Structure
+## ⚙️ Quick Start Installation (3 Steps)
 
-```text
-billing/
-├── app/                  # Next.js App Router folders
-│   ├── api/              # API routes (dashboard, products, bills)
-│   ├── bills/            # Billing UI (new, lists, detailed page)
-│   ├── products/         # Catalog UI (lists, new, edit forms)
-│   ├── globals.css       # Core Tailwind and printing styles
-│   └── layout.tsx        # Dashboard root shell with Sidebar
-├── components/           # Reusable frontend components
-├── lib/                  # DB connection and mongoose adapters
-├── models/               # Mongoose Schema definitions (Product, Bill)
-├── public/               # Static assets
-├── .env.local.example    # Configuration variables blueprint
-└── package.json          # Dependency packages configurations
+Follow these simple steps to install and run the project locally:
+
+### 1. Clone the Repository
+Open your terminal and run:
+```bash
+git clone https://github.com/rajneeshverma1/Lab-bIlling-System.git
+cd Lab-bIlling-System
 ```
 
----
-
-## ⚙ Setup Instructions
-
-### 1. Prerequisite
-Ensure you have **Node.js** and **MongoDB** installed and running on your system.
-
-### 2. Install Dependencies
+### 2. Install Packages & Setup Env
+Install the required packages:
 ```bash
 npm install
 ```
+Next, create the environment file to connect to your MongoDB:
+- **On Mac/Linux**:
+  ```bash
+  cp .env.local.example .env.local
+  ```
+- **On Windows (Command Prompt)**:
+  ```cmd
+  copy .env.local.example .env.local
+  ```
+- **On Windows (PowerShell)**:
+  ```powershell
+  cp .env.local.example .env.local
+  ```
+*(Open `.env.local` in your editor and configure your `MONGODB_URI` if you are using MongoDB Atlas or a non-default local URI).*
 
-### 3. Environment Variables Config
-Create a copy of `.env.local.example` named `.env.local` and configure your database URI:
-```bash
-MONGODB_URI=mongodb://localhost:27017/computer_lab_billing
-NEXT_PUBLIC_APP_NAME="Computer Lab Billing System"
-```
-
-### 4. Running the Project
-Launch the local Next.js development server:
+### 3. Start the Application
+Run the Next.js development server:
 ```bash
 npm run dev
 ```
-Open **[http://localhost:3000](http://localhost:3000)** in your browser to view the application.
+Open **[http://localhost:3000](http://localhost:3000)** in your browser, and you're good to go! 🎉
